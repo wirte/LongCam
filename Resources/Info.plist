@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.longcam.recorder</string>
+<key>CFBundleDisplayName</key><string>LongCam</string>
+<key>CFBundleName</key><string>LongCam</string>
+<key>CFBundleExecutable</key><string>LongCam</string>
+<key>CFBundleIconFile</key><string>LongCam.icns</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>CFBundleLocalizations</key><array><string>zh-Hans</string></array>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.video</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSCameraUsageDescription</key><string>用于所选摄像头的实时预览和本地录像，关闭窗口后正在执行的任务会继续。</string>
+<key>NSMicrophoneUsageDescription</key><string>仅在启用录音时，将所选麦克风的声音写入本地录像。</string>
+<key>NSRemovableVolumesUsageDescription</key><string>将录像保存到你选择的外接磁盘目录。</string>
+<key>NSSupportsAutomaticTermination</key><false/>
+<key>NSSupportsSuddenTermination</key><false/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict></plist>

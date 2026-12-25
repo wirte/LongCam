@@ -1,0 +1,36 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
+		4411227784337DBB3AE28994 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App.swift"; sourceTree = "<group>"; };
+		0742EAAFE818D8AF1F2654FF = { isa = PBXBuildFile; fileRef = 4411227784337DBB3AE28994; };
+		5B7A202606C473E4D3AACFA9 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Camera.swift"; sourceTree = "<group>"; };
+		C0FC407BA22F8817851BDF4A = { isa = PBXBuildFile; fileRef = 5B7A202606C473E4D3AACFA9; };
+		4F0004FBB412A7107FE9F729 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Interface.swift"; sourceTree = "<group>"; };
+		841052D0589F9BB9AC887D1B = { isa = PBXBuildFile; fileRef = 4F0004FBB412A7107FE9F729; };
+		499F784D5DDC54A211E9D82F = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Model.swift"; sourceTree = "<group>"; };
+		9BF3D82A6B2577141930F6D8 = { isa = PBXBuildFile; fileRef = 499F784D5DDC54A211E9D82F; };
+		3127208C4ED8134A29591D92 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Movie.swift"; sourceTree = "<group>"; };
+		1D88A3BD17DB89A53A05DAED = { isa = PBXBuildFile; fileRef = 3127208C4ED8134A29591D92; };
+		0991948DBEFEC33CC776D59D = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Store.swift"; sourceTree = "<group>"; };
+		5CC0D972A739984FFFBD4091 = { isa = PBXBuildFile; fileRef = 0991948DBEFEC33CC776D59D; };
+		96A2FEF15C72BB1CC9227133 = { isa = PBXFileReference; lastKnownFileType = image.icns; path = "LongCam.icns"; sourceTree = "<group>"; };
+		4EDD0F32AD7373AFF52E44EB = { isa = PBXBuildFile; fileRef = 96A2FEF15C72BB1CC9227133; };
+		7B594B6DB375E1BF3F23CDD6 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		38A007151ABE87CC01A5B6E9 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LongCam.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2EB56BE3C2D93CDAB0C52E67 = { isa = PBXGroup; children = (4411227784337DBB3AE28994, 5B7A202606C473E4D3AACFA9, 4F0004FBB412A7107FE9F729, 499F784D5DDC54A211E9D82F, 3127208C4ED8134A29591D92, 0991948DBEFEC33CC776D59D, ); path = Sources; sourceTree = "<group>"; };
+		87DF60DE337FB58864343E39 = { isa = PBXGroup; children = (96A2FEF15C72BB1CC9227133, 7B594B6DB375E1BF3F23CDD6, ); path = Resources; sourceTree = "<group>"; };
+		FE0A091FDBFB3E9C31B7A1BD = { isa = PBXGroup; children = (38A007151ABE87CC01A5B6E9, ); name = Products; sourceTree = "<group>"; };
+		DC76E9F0C0006E8F919E0C51 = { isa = PBXGroup; children = (2EB56BE3C2D93CDAB0C52E67, 87DF60DE337FB58864343E39, FE0A091FDBFB3E9C31B7A1BD, ); sourceTree = "<group>"; };
+		0A528946CA09CF8CC7D6C4ED = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (0742EAAFE818D8AF1F2654FF, C0FC407BA22F8817851BDF4A, 841052D0589F9BB9AC887D1B, 9BF3D82A6B2577141930F6D8, 1D88A3BD17DB89A53A05DAED, 5CC0D972A739984FFFBD4091, ); runOnlyForDeploymentPostprocessing = 0; };
+		B1913FD6BA81FF95575DAD0C = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (4EDD0F32AD7373AFF52E44EB, ); runOnlyForDeploymentPostprocessing = 0; };
+		29A71D60086810B28FA29E4F = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		7082CC0B6FC1282FCEABD07A = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; ARCHS = arm64; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; PRODUCT_NAME = LongCam; PRODUCT_BUNDLE_IDENTIFIER = local.longcam.recorder; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Resources/Info.plist; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; ENABLE_APP_SANDBOX = NO; ENABLE_HARDENED_RUNTIME = NO; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; }; name = Debug; };
+		639A7CA24D39909E713B47F7 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; ARCHS = arm64; SWIFT_OPTIMIZATION_LEVEL = "-O"; SWIFT_COMPILATION_MODE = wholemodule; PRODUCT_NAME = LongCam; PRODUCT_BUNDLE_IDENTIFIER = local.longcam.recorder; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Resources/Info.plist; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Manual; ENABLE_APP_SANDBOX = NO; ENABLE_HARDENED_RUNTIME = NO; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; }; name = Release; };
+		DBC1F132A3B6D94B1DF33607 = { isa = XCConfigurationList; buildConfigurations = (7082CC0B6FC1282FCEABD07A, 639A7CA24D39909E713B47F7, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		89E1FD6268CC0F221A2BE178 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; ARCHS = arm64; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; }; name = Debug; };
+		E6DE6C99132752C914FEF632 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 14.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; ARCHS = arm64; SWIFT_OPTIMIZATION_LEVEL = "-O"; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+		FBD3510CED826C9DAA696E48 = { isa = XCConfigurationList; buildConfigurations = (89E1FD6268CC0F221A2BE178, E6DE6C99132752C914FEF632, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		0E8A3AD980EC179856012B7E = { isa = PBXNativeTarget; buildConfigurationList = DBC1F132A3B6D94B1DF33607; buildPhases = (0A528946CA09CF8CC7D6C4ED, 29A71D60086810B28FA29E4F, B1913FD6BA81FF95575DAD0C, ); buildRules = (); dependencies = (); name = LongCam; productName = LongCam; productReference = 38A007151ABE87CC01A5B6E9; productType = "com.apple.product-type.application"; };
+		98F54143AB4E86B28C3AFEE0 = { isa = PBXProject; attributes = { LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; }; buildConfigurationList = FBD3510CED826C9DAA696E48; compatibilityVersion = "Xcode 14.0"; developmentRegion = "zh-Hans"; hasScannedForEncodings = 0; knownRegions = ("zh-Hans", en, Base, ); mainGroup = DC76E9F0C0006E8F919E0C51; productRefGroup = FE0A091FDBFB3E9C31B7A1BD; projectDirPath = ""; projectRoot = ""; targets = (0E8A3AD980EC179856012B7E, ); };
+ }; rootObject = 98F54143AB4E86B28C3AFEE0;
+}
